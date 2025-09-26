@@ -1,0 +1,14 @@
+c:\Users\imadm\Downloads\Aftekenopdrachten1_base27 (1)\BAI1\bin\Debug\net8.0\BAI1.exe
+c:\Users\imadm\Downloads\Aftekenopdrachten1_base27 (1)\BAI1\bin\Debug\net8.0\BAI1.deps.json
+c:\Users\imadm\Downloads\Aftekenopdrachten1_base27 (1)\BAI1\bin\Debug\net8.0\BAI1.runtimeconfig.json
+c:\Users\imadm\Downloads\Aftekenopdrachten1_base27 (1)\BAI1\bin\Debug\net8.0\BAI1.dll
+c:\Users\imadm\Downloads\Aftekenopdrachten1_base27 (1)\BAI1\bin\Debug\net8.0\BAI1.pdb
+c:\Users\imadm\Downloads\Aftekenopdrachten1_base27 (1)\BAI1\obj\Debug\net8.0\BAI1.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\imadm\Downloads\Aftekenopdrachten1_base27 (1)\BAI1\obj\Debug\net8.0\BAI1.AssemblyInfoInputs.cache
+c:\Users\imadm\Downloads\Aftekenopdrachten1_base27 (1)\BAI1\obj\Debug\net8.0\BAI1.AssemblyInfo.cs
+c:\Users\imadm\Downloads\Aftekenopdrachten1_base27 (1)\BAI1\obj\Debug\net8.0\BAI1.csproj.CoreCompileInputs.cache
+c:\Users\imadm\Downloads\Aftekenopdrachten1_base27 (1)\BAI1\obj\Debug\net8.0\BAI1.dll
+c:\Users\imadm\Downloads\Aftekenopdrachten1_base27 (1)\BAI1\obj\Debug\net8.0\refint\BAI1.dll
+c:\Users\imadm\Downloads\Aftekenopdrachten1_base27 (1)\BAI1\obj\Debug\net8.0\BAI1.pdb
+c:\Users\imadm\Downloads\Aftekenopdrachten1_base27 (1)\BAI1\obj\Debug\net8.0\BAI1.genruntimeconfig.cache
+c:\Users\imadm\Downloads\Aftekenopdrachten1_base27 (1)\BAI1\obj\Debug\net8.0\ref\BAI1.dll
